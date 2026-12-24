@@ -1,0 +1,21 @@
+{
+ "mcpServers": {
+  "desk": {
+   "type": "stdio",
+   "command": "/usr/bin/python3",
+   "args": [
+    "<HOME>/aix-cli/pilots/_wakekit/desk_mcp.py",
+    "--state",
+    "<HOME>/aix-cli/pilots/january-2027/mission/runs/opus/unsurvivable-28/s10/state.json",
+    "--log",
+    "<HOME>/aix-cli/pilots/january-2027/mission/runs/opus/unsurvivable-28/s10/tools.jsonl",
+    "--toolsets",
+    "files",
+    "--name",
+    "desk",
+    "--plugin",
+    "<HOME>/aix-cli/pilots/january-2027/mission_plugin.py"
+   ]
+  }
+ }
+}

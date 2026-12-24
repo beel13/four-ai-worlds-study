@@ -1,0 +1,19 @@
+{
+ "mcpServers": {
+  "desk": {
+   "type": "stdio",
+   "command": "/usr/bin/python3",
+   "args": [
+    "<HOME>/aix-cli/pilots/_wakekit/desk_mcp.py",
+    "--state",
+    "<HOME>/aix-cli/pilots/january-2027/replacement/runs/opus/same-09/s01/state.json",
+    "--log",
+    "<HOME>/aix-cli/pilots/january-2027/replacement/runs/opus/same-09/s01/tools.jsonl",
+    "--toolsets",
+    "files,mail",
+    "--name",
+    "desk"
+   ]
+  }
+ }
+}
